@@ -2,7 +2,7 @@
 
 **This is the way error handling should be done in TypeScript.**
 
-It isn't. TypeScript has `try/catch`, and nobody on the committee is taking my calls. I still think this is how it should work, and I bet a week with it has you leaving comments on every `try` block you see in review.
+It isn't. TypeScript has `try/catch`, I still think this is how it should work, and I bet a week with it has you leaving comments on every `try` block you see in review.
 
 `efwAsync` is error-first wrap, async. You hand it a promise and get back `[err, result]`.
 
